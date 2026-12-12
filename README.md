@@ -20,6 +20,8 @@
 
 | Package | Platform | Notes |
 | :--- | :--- | :--- |
+| `FrameForge_v2.2_Windows.zip` | Windows | Lightweight script only (requires `ffmpeg` & `ffprobe` in `PATH`) — Windows only for now |
+| `FrameForge_v2.2_Windows_Portable.7z` | Windows (x86_64) | Self-contained with bundled `ffmpeg.exe` & `ffprobe.exe` — Windows only for now |
 | `FrameForge_v1.4.zip` | Windows / Linux / macOS | Lightweight scripts only (requires `ffmpeg` & `ffprobe` in `PATH`) |
 | `FrameForge_v1.4_Windows_Portable.7z` | Windows (x86_64) | Self-contained with bundled `ffmpeg.exe` & `ffprobe.exe` |
 | `FrameForge_v1.4_Linux_Portable.7z` | Linux (x86_64) | Self-contained with bundled `ffmpeg` & `ffprobe` |
