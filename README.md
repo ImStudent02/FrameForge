@@ -39,4 +39,4 @@
    ```
 4. Follow the prompts: **Image path → Audio path → Aspect ratio → Output directory**.
 
-For full setup instructions, system requirements, and architecture notes (including ARM64), see the **[User Manual](USER_MANUAL.md)**.
+For full setup instructions, system requirements, and architecture notes (including ARM64), see the **[User Manual v2.2](USER_MANUAL_v2.2.md)** or **[User Manual v1.4](USER_MANUAL_v1.4.md)**.
